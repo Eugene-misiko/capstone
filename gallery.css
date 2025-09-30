@@ -1,0 +1,133 @@
+ *{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    margin: 0px;
+    
+}
+.body {
+    background-attachment: fixed;
+    background-size: cover;
+    margin: 0px;
+    height: 100vh;
+    background-position: center;
+    transform-origin: center;
+    background-color: rgb(184, 157, 138);
+    
+}
+
+
+
+.nav-bar{
+        width: 100%;
+        background-color: rgb(244, 228, 188);
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px;
+}
+.logo{
+    margin: 0;
+    padding: 0;
+}
+.logo img {
+    height: 70px;
+    width: auto;
+}
+
+.nav-bar a {
+    text-decoration: none;
+    display: flex;
+    font-style: normal;
+    font-size: large;
+    color: rgb(160, 82, 45);
+    transition: transform 0.20s ease-in, color 0.20s ease-out;
+    
+}
+.nav-bar a:hover {
+    color: black;
+    cursor: pointer;
+    text-decoration: underline;
+    transform: scale(1.05s);
+}
+
+
+
+.bar {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    margin-top: 80px;
+    list-style-type: none;
+    margin-right: 40px;     
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-left: px;
+    padding: 20px;
+    background: url(assets/good\ hotel.jpg) no-repeat center center/cover ;
+    
+}
+.gallery img {
+    width: 200px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    
+}
+
+
+.gallery img:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+    border-color: burlywood;
+    background-color: aqua;
+   
+}
+.page {
+    display: flex;
+    gap: 80px;
+    justify-content: center;
+    
+}
+/* footer section */
+.footer {
+    background-color:saddlebrown;
+    color: rgb(249,168,212);
+    display: flex;
+    height: 200px;
+    gap: 40px;
+    justify-content: center; 
+}
+.footer li {
+    list-style-type: none;
+    color: blue;
+    margin-top: 50px;
+
+}
+.define {
+    margin-top: 50px;
+    display: flex;
+    gap: 30px;
+}
+li:hover {
+    color: pink;
+    text-decoration: underline;
+   
+}
+.social  ul{
+    display: flex;
+    gap: 20px;
+}
+.vertical-line {
+  border-left: 2px solid black; 
+  height: 150px; 
+  margin: 0 auto; 
+  margin-top: 30px;
+  
+}

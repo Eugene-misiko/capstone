@@ -1,0 +1,197 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+}
+.body {
+    background-color:rgb(185, 155, 125);
+   
+ }
+.nav-bar{
+        width: 100%;
+        background-color: rgb(244, 228, 188);
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px;
+}
+.logo{
+    margin: 0;
+    padding: 0;
+}
+.logo img {
+    height: 70px;
+    width: auto;
+}
+
+.nav-bar a {
+    text-decoration: none;
+    display: flex;
+    font-style: normal;
+    font-size: large;
+    color: rgb(160, 82, 45);
+    transition: transform 0.20s ease-in, color 0.20s ease-out;
+    
+}
+.nav-bar a:hover {
+    color: black;
+    cursor: pointer;
+    text-decoration: underline;
+    transform: scale(1.05s);
+}
+
+.bar {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    margin-top: 80px;
+    list-style-type: none;
+    margin-right: 40px;     
+}
+    
+
+    
+.menu-section  {
+    display: flex;
+    gap: 40px;
+    background: url(assets/good\ hotel.jpg) no-repeat center center/cover ;
+    width: 100%;
+    height: 80vh;
+    
+}
+.page {
+    display: flex;
+    gap: 80px;
+    justify-content: center;
+}
+.drinks{
+    display: flex;
+    gap: 0px;
+    justify-content: center;
+    background-color: rgb(147, 104, 73);
+    height: 500px;
+    width: 650px;
+    border-radius: 8px;
+    margin-left: 50px;
+    margin-top: 10px;
+    
+    
+}
+.lemonade {
+    background-color: rgb(95, 58, 12);
+    height: 300px;
+    width: 450px;
+    justify-content: center;
+    border-radius: 8px;
+    margin-top: 65px;
+    margin-right: 70px;
+}
+.lemoimg {
+     height: 200px;
+    width: 150px;
+    margin-left: 35px;
+    border-radius: 8px;
+}
+.expresso {
+    background-color:   rgb(95, 58, 12);
+    height: 300px;
+    width: 450px;
+    justify-content: center;
+    border-radius: 8px;
+    margin-top: 65px;
+    margin-right: 60px;
+    
+}
+.exprimg {
+    height: 200px;
+    width: 150px;
+    margin-left: 35px;
+    border-radius: 8px;
+}
+.stater {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    background-color: rgb(147, 104, 73);
+    height: 500px;
+    width: 650px;
+    border-radius: 8px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.oyster{
+     background-color:  rgb(95, 58, 12);
+    height: 300px;
+    width: 450px;
+    justify-content: center;
+    border-radius: 8px;
+    margin-top: 65px;
+   
+    
+}
+.migno {
+    height: 200px;
+    width: 150px;
+    margin-left: 30px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.mushroom{
+     background-color:  rgb(95, 58, 12);
+    height: 300px;
+    width: 450px;
+    justify-content: center;
+    border-radius: 8px;
+    margin-top: 65px;
+    margin-right: 20px;
+}
+.bell {
+     height: 200px;
+    width: 150px;
+    margin-left: 30px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+}
+.h2 {
+    margin-left: 10px;
+    margin-top: 20px;
+}
+/* footer section */
+.footer {
+    background-color: rgb(175, 96, 40);
+    color: rgb(249,168,212);
+    display: flex;
+    gap: 40px;
+    justify-content: center; 
+    position: relative;
+    width: 100%;
+    margin-top: 40px;
+    width: 100%;
+    height: 200px;
+    
+}   
+.footer li {
+    list-style-type: none;
+    color: blue;
+    margin-top: 50px;
+    display: flex;
+}
+ li:hover {
+    cursor: pointer;
+    transform: scale(1.5);
+    color: pink;
+    text-decoration: underline;  
+ }
+.define {
+    margin-top: 60px;
+    display: flex;
+    gap: 30px;
+}
+.social ul {
+    display: flex;
+    margin-top: 30px;
+    gap: 20px;
+    
+}
